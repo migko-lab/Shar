@@ -5,6 +5,7 @@ package.domain = com.migkolab
 source.dir = .
 source.include_exts = py,png,jpg,jpeg,json
 version = 1.0
+p4a.blacklist_requirements = lzma
 
 requirements = python3,kivy==2.3.0,Cython==0.29.36
 
